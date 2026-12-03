@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Harshita77-hem/leetcode-/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harshita77-hem/leetcode-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/Harshita77-hem/leetcode-/tree/master/0031-next-permutation) |
+| [0061-rotate-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/Harshita77-hem/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Harshita77-hem/leetcode-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Harshita77-hem/leetcode-/tree/master/0141-linked-list-cycle) |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](https://github.com/Harshita77-hem/leetcode-/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Harshita77-hem/leetcode-/tree/master/0025-reverse-nodes-in-k-group) |
+| [0061-rotate-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/Harshita77-hem/leetcode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Harshita77-hem/leetcode-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Harshita77-hem/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
