@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Harshita77-hem/leetcode-/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/Harshita77-hem/leetcode-/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Harshita77-hem/leetcode-/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Harshita77-hem/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Harshita77-hem/leetcode-/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Harshita77-hem/leetcode-/tree/master/0229-majority-element-ii) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Harshita77-hem/leetcode-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Harshita77-hem/leetcode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Harshita77-hem/leetcode-/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Harshita77-hem/leetcode-/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Harshita77-hem/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0234-palindrome-linked-list) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Harshita77-hem/leetcode-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/Harshita77-hem/leetcode-/tree/master/0023-merge-k-sorted-lists) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Harshita77-hem/leetcode-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Harshita77-hem/leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshita77-hem/leetcode-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Harshita77-hem/leetcode-/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -271,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Harshita77-hem/leetcode-/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/Harshita77-hem/leetcode-/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -423,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/Harshita77-hem/leetcode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Harshita77-hem/leetcode-/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Harshita77-hem/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Harshita77-hem/leetcode-/tree/master/0234-palindrome-linked-list) |
