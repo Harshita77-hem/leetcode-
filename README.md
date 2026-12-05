@@ -227,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Harshita77-hem/leetcode-/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/Harshita77-hem/leetcode-/tree/master/0832-flipping-an-image) |
 | [1009-complement-of-base-10-integer](https://github.com/Harshita77-hem/leetcode-/tree/master/1009-complement-of-base-10-integer) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Harshita77-hem/leetcode-/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Binary Search
 |  |
 | ------- |
