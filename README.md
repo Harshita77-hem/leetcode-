@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Harshita77-hem/leetcode-/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Harshita77-hem/leetcode-/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshita77-hem/leetcode-/tree/master/0240-search-a-2d-matrix-ii) |
+| [0260-single-number-iii](https://github.com/Harshita77-hem/leetcode-/tree/master/0260-single-number-iii) |
 | [0349-intersection-of-two-arrays](https://github.com/Harshita77-hem/leetcode-/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/Harshita77-hem/leetcode-/tree/master/0410-split-array-largest-sum) |
 | [0454-4sum-ii](https://github.com/Harshita77-hem/leetcode-/tree/master/0454-4sum-ii) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Harshita77-hem/leetcode-/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Harshita77-hem/leetcode-/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Harshita77-hem/leetcode-/tree/master/0231-power-of-two) |
+| [0260-single-number-iii](https://github.com/Harshita77-hem/leetcode-/tree/master/0260-single-number-iii) |
 | [0389-find-the-difference](https://github.com/Harshita77-hem/leetcode-/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Harshita77-hem/leetcode-/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/Harshita77-hem/leetcode-/tree/master/0832-flipping-an-image) |
